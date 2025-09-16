@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  
+}
+html {
+  scroll-behavior: smooth;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Styling for sliders */
+.slider-range {
+  width: 100%;
+  height: 8px;
+  background: linear-gradient(to right, #7D50FF, #FF47D7);
+  border-radius: 8px;
+  outline: none;
+  transition: background 0.3s ease;
+  box-shadow: 0 0 8px 2px rgba(255, 71, 215, 0.7);
+  animation: glow 1.5s infinite alternate;
+}
+
+.slider-range::-webkit-slider-runnable-track {
+  background: transparent;
+}
+
+.slider-range::-webkit-slider-thumb {
+  width: 20px;
+  height: 20px;
+  background: #ff47d7;
+  border-radius: 50%;
+  border: none;
+  box-shadow: 0 0 5px rgba(255, 71, 215, 0.7);
+}
+
+@keyframes glow {
+  0% {
+    box-shadow: 0 0 15px rgba(255, 71, 215, 0.7);
+  }
+  100% {
+    box-shadow: 0 0 25px rgba(255, 71, 215, 0.8);
+  }
+}
